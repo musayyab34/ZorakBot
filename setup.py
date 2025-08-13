@@ -47,7 +47,7 @@ setuptools.setup(
             "pre-commit==3.8.0",
             "PyYAML==6.0.2",
             "ruff==0.9.10",
-            "virtualenv==20.28.1",
+            "virtualenv==20.34.0",
             "versioneer",
         ],
         # 'test': ['coverage'],
